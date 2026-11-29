@@ -1,9 +1,7 @@
 #BR = Portuguese
 #EN = English
 
-
 #EN - This is a code that sums only the even numbers of a list of integers, returning the final result.
-
 #BR - Este é um código que soma apenas os números pares de uma lista de inteiros, retornando o resultado final.
 
 class Solution:
@@ -26,6 +24,7 @@ print(f"The sum of the even numbers is: {result}")  # RESULT: 2 + 4 + 6 = 12
 print()
 
 # --------------------------------------------------------------------------
+
 # 1
 #EN - This is a solution to the "Two Sum" problem of LetCode, where we need to find two numbers in a list that add up to a specific target.
 
@@ -45,7 +44,7 @@ call = Solution()                                 # Call the class + function //
 
 test_list = [5, 7, 2, 15]                         # Test list /// Lista de teste 
 #               ^  ^
-#              [1, 2]
+#           [0, 1, 2, 3]                          # This is the index of the elements in the list /// Esta é a posição dos elementos na lista 
 target = 9                                        
 result = call.twoSum(test_list, target)           # Call the function /// Chama a função
 
