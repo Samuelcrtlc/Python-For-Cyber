@@ -8,5 +8,5 @@ The goal of this project is to document my learning progress, organizing my code
 
 Bem-vindo ao meu repositório dedicado à lógica de programação, conceitos de rede e scripts de segurança da informação com Python. 
 
-O objetivo deste projeto é documentar meu progresso de aprendizado, organizando meu código desde os fundamentos absolutos até codigos que envolvam automação de ataque ou defesa, No começo a maioria vão ser de exercicios tirados do LeetCode
+O objetivo deste projeto é documentar meu progresso de aprendizado, organizando meu código desde os fundamentos absolutos até codigos que envolvam automação de ataque ou defesa, No começo a maioria vão ser de exercicios tirados do LeetCode.
 
